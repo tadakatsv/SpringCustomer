@@ -1,0 +1,41 @@
+POST:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers
+{
+  "name": "Mikhailo",
+  "address": "Odesa",
+  "phone": "093-111-22-33"
+}
+{
+  "name": "Artem",
+  "address": "Odesa",
+  "phone": "098-111-22-33"
+}
+
+
+GET:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers
+
+GET:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers/1
+
+PUT:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers/1
+{
+  "name": "Nikita",
+  "address": "Odesa",
+  "phone": "093-111-22-33"
+}
+
+DELETE:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers/1
+
+POST:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers/1
+{
+  "name": "Mykyta",
+  "address": "Odesa",
+  "phone": "066-111-22-33"
+}
+
+Останній кастомер
+GET:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers/last-entity
+
+Знайти по name
+GET:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers/query-by-name?name=Mykyta
+
+Сортування
+GET:http://localhost:8080/SpringCustomer-1.0-SNAPSHOT/api/v1/customers/query-order-by?orderBy=name

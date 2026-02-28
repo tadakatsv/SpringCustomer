@@ -9,7 +9,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.*;
 
-@Service("UserServiceImpl")
+@Service("CustomerServiceImpl")
 public class CustomerServiceImpl implements CustomerService {
 
     @Autowired
